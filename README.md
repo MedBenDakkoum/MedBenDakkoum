@@ -19,6 +19,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1200&pause=500&color=79C0FF&background=161B22&multiline=true&repeat=false&width=800&height=70&lines=%E2%94%8C%E2%94%80%E2%94%80%28med%40dev%29-%5B~%5D;%E2%94%94%E2%94%80%24+cat+.%2Fabout.txt" alt="$ cat ./about.txt" />
 
+<img align="right" width="260" src="https://raw.githubusercontent.com/moseddi/moseddi/output/network.svg" alt="Animated neural network graph" />
+
 ```python
 class MohamedBenDakkoum:
     def __init__(self):
