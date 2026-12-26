@@ -34,10 +34,10 @@ class MohamedBenDakkoum:
         return "Turn AI capabilities into practical, reliable software."
 ```
 
-- **Focus:** Applied AI, Deep Learning, Generative AI, and intelligent applications.
-- **Hands-on:** Multimodal model development, neural network architectures, and RAG-based systems.
-- **Engineering:** Full-stack applications and backend services with attention to architecture, testing, and deployment.
-- **Currently exploring:** Multimodal RAG, LLM-powered applications, and production-oriented AI systems.
+- **Focus:** Applied AI, Deep Learning, GenAI, and intelligent systems.
+- **Hands-on:** Multimodal models, neural network architectures, and RAG systems.
+- **Engineering:** Full-stack and backend development, architecture, testing, and deployment.
+- **Exploring:** Multimodal RAG, LLM-powered apps, and production-ready AI systems.
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:0d1117" alt="" />
 
