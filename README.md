@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:162630,50:172627,100:19261f&height=230&section=header&text=Mohamed%20Ben%20Dakkoum&fontSize=48&fontColor=38BDF8&fontAlignY=40&desc=Software%20Engineer%20%2F%2F%20GenAI%20%2B%20Deep%20Learning%20%2F%2F%20DevOps&descSize=18&descAlignY=65&descColor=38BDF8" alt="Mohamed Ben Dakkoum banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+intelligent+software+systems;Deep+Learning+%2B+Generative+AI;From+AI+models+to+real-world+applications" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+intelligent+software+systems;Deep+Learning+%2B+Generative+AI;From+AI+models+to+real-world+applications;Engineering+scalable+Microservices+architectures" alt="Typing animation" />
 
 <br/>
 
