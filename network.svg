@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<style>
+  .link{stroke:#38bdf8;stroke-opacity:.45;stroke-dasharray:5 9;animation:flow 1.4s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-28}}
+  .node{fill:#38bdf8;animation:pulse 2s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.3}}
+</style>
+<g class="links">
+<line class="link" x1="35" y1="98" x2="112" y2="46"/>
+<line class="link" x1="35" y1="98" x2="112" y2="98"/>
+<line class="link" x1="35" y1="98" x2="112" y2="150"/>
+<line class="link" x1="35" y1="98" x2="112" y2="202"/>
+<line class="link" x1="35" y1="98" x2="112" y2="254"/>
+<line class="link" x1="35" y1="150" x2="112" y2="46"/>
+<line class="link" x1="35" y1="150" x2="112" y2="98"/>
+<line class="link" x1="35" y1="150" x2="112" y2="150"/>
+<line class="link" x1="35" y1="150" x2="112" y2="202"/>
+<line class="link" x1="35" y1="150" x2="112" y2="254"/>
+<line class="link" x1="35" y1="202" x2="112" y2="46"/>
+<line class="link" x1="35" y1="202" x2="112" y2="98"/>
+<line class="link" x1="35" y1="202" x2="112" y2="150"/>
+<line class="link" x1="35" y1="202" x2="112" y2="202"/>
+<line class="link" x1="35" y1="202" x2="112" y2="254"/>
+<line class="link" x1="112" y1="46" x2="189" y2="46"/>
+<line class="link" x1="112" y1="46" x2="189" y2="98"/>
+<line class="link" x1="112" y1="46" x2="189" y2="150"/>
+<line class="link" x1="112" y1="46" x2="189" y2="202"/>
+<line class="link" x1="112" y1="46" x2="189" y2="254"/>
+<line class="link" x1="112" y1="98" x2="189" y2="46"/>
+<line class="link" x1="112" y1="98" x2="189" y2="98"/>
+<line class="link" x1="112" y1="98" x2="189" y2="150"/>
+<line class="link" x1="112" y1="98" x2="189" y2="202"/>
+<line class="link" x1="112" y1="98" x2="189" y2="254"/>
+<line class="link" x1="112" y1="150" x2="189" y2="46"/>
+<line class="link" x1="112" y1="150" x2="189" y2="98"/>
+<line class="link" x1="112" y1="150" x2="189" y2="150"/>
+<line class="link" x1="112" y1="150" x2="189" y2="202"/>
+<line class="link" x1="112" y1="150" x2="189" y2="254"/>
+<line class="link" x1="112" y1="202" x2="189" y2="46"/>
+<line class="link" x1="112" y1="202" x2="189" y2="98"/>
+<line class="link" x1="112" y1="202" x2="189" y2="150"/>
+<line class="link" x1="112" y1="202" x2="189" y2="202"/>
+<line class="link" x1="112" y1="202" x2="189" y2="254"/>
+<line class="link" x1="112" y1="254" x2="189" y2="46"/>
+<line class="link" x1="112" y1="254" x2="189" y2="98"/>
+<line class="link" x1="112" y1="254" x2="189" y2="150"/>
+<line class="link" x1="112" y1="254" x2="189" y2="202"/>
+<line class="link" x1="112" y1="254" x2="189" y2="254"/>
+<line class="link" x1="189" y1="46" x2="266" y2="124"/>
+<line class="link" x1="189" y1="46" x2="266" y2="176"/>
+<line class="link" x1="189" y1="98" x2="266" y2="124"/>
+<line class="link" x1="189" y1="98" x2="266" y2="176"/>
+<line class="link" x1="189" y1="150" x2="266" y2="124"/>
+<line class="link" x1="189" y1="150" x2="266" y2="176"/>
+<line class="link" x1="189" y1="202" x2="266" y2="124"/>
+<line class="link" x1="189" y1="202" x2="266" y2="176"/>
+<line class="link" x1="189" y1="254" x2="266" y2="124"/>
+<line class="link" x1="189" y1="254" x2="266" y2="176"/>
+</g>
+<g>
+<circle class="node" cx="35" cy="98" r="10" style="animation-delay:0.47s"/>
+<circle class="node" cx="35" cy="150" r="10" style="animation-delay:0.21s"/>
+<circle class="node" cx="35" cy="202" r="10" style="animation-delay:0.79s"/>
+<circle class="node" cx="112" cy="46" r="10" style="animation-delay:0.31s"/>
+<circle class="node" cx="112" cy="98" r="10" style="animation-delay:0.13s"/>
+<circle class="node" cx="112" cy="150" r="10" style="animation-delay:0.8s"/>
+<circle class="node" cx="112" cy="202" r="10" style="animation-delay:1.84s"/>
+<circle class="node" cx="112" cy="254" r="10" style="animation-delay:1.6s"/>
+<circle class="node" cx="189" cy="46" r="10" style="animation-delay:1.53s"/>
+<circle class="node" cx="189" cy="98" r="10" style="animation-delay:0.44s"/>
+<circle class="node" cx="189" cy="150" r="10" style="animation-delay:1.07s"/>
+<circle class="node" cx="189" cy="202" r="10" style="animation-delay:0.55s"/>
+<circle class="node" cx="189" cy="254" r="10" style="animation-delay:0.35s"/>
+<circle class="node" cx="266" cy="124" r="10" style="animation-delay:0.21s"/>
+<circle class="node" cx="266" cy="176" r="10" style="animation-delay:0.43s"/>
+</g>
+</svg>
